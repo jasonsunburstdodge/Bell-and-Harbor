@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-01T19:56:27.121Z",
-  "sourceCommit": "9bbc7415b0a50d0882338612f4cd222cbd40105a",
+  "capturedAt": "2026-12-01T22:06:14.340Z",
+  "sourceCommit": "8a37d94a4fda5acef0140c16bbc0e429ef5dc146",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -168,6 +168,10 @@
           {
             "name": "footer-sitemap.css",
             "version": null
+          },
+          {
+            "name": "menu-illustrations.css",
+            "version": null
           }
         ],
         "brandNavy": "#002140",
@@ -231,6 +235,10 @@
           },
           {
             "name": "footer-sitemap.css",
+            "version": null
+          },
+          {
+            "name": "menu-illustrations.css",
             "version": null
           }
         ],
