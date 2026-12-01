@@ -24,7 +24,7 @@ const views=routes.flatMap(([name,route,selector])=>[
  [`${name}-desktop`,route,1024,name==='home'?1000:900,selector],
  [`${name}-mobile`,route,390,844,selector]
 ]);
-const menuCounts={'menus/main/':42,'menus/kids/':3,'menus/drinks/':9};
+const menuCounts={'menus/main/':34,'menus/kids/':3,'menus/drinks/':9};
 fs.mkdirSync(out,{recursive:true});
 const b=await chromium.launch({headless:true,args:['--no-sandbox']});
 const result={capturedAt:new Date().toISOString(),sourceCommit:process.env.GITHUB_SHA||null,expectedStyleVersion:version,issues:[],views:[]};
