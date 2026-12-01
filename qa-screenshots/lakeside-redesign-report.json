@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T19:56:04.562Z",
+  "capturedAt": "2026-12-01T22:11:41.514Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
   "issues": [],
   "screenshots": {
@@ -83,11 +83,11 @@
           "loaded": true
         },
         {
-          "src": "lakeside-grilled-salmon-open-patio.webp",
+          "src": "bell-and-harbor-lemon-garlic-butter-salmon.webp",
           "loaded": true
         },
         {
-          "src": "berry-craft-cocktail-closeup-open-patio.webp",
+          "src": "bell-and-harbor-misty-bay-paloma.webp",
           "loaded": true
         },
         {
@@ -187,11 +187,11 @@
           "loaded": true
         },
         {
-          "src": "lakeside-grilled-salmon-open-patio.webp",
+          "src": "bell-and-harbor-lemon-garlic-butter-salmon.webp",
           "loaded": true
         },
         {
-          "src": "berry-craft-cocktail-closeup-open-patio.webp",
+          "src": "bell-and-harbor-misty-bay-paloma.webp",
           "loaded": true
         },
         {
@@ -291,11 +291,11 @@
           "loaded": true
         },
         {
-          "src": "lakeside-grilled-salmon-open-patio.webp",
+          "src": "bell-and-harbor-lemon-garlic-butter-salmon.webp",
           "loaded": true
         },
         {
-          "src": "berry-craft-cocktail-closeup-open-patio.webp",
+          "src": "bell-and-harbor-misty-bay-paloma.webp",
           "loaded": true
         },
         {
@@ -432,9 +432,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      119.83,
-      94.11,
-      87.11
+      119.95,
+      94.49,
+      88.56
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
