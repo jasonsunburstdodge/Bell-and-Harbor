@@ -1,0 +1,17 @@
+.menu-illustration-band {
+  background: #002140;
+  padding: clamp(1.25rem, 3.5vw, 2.5rem) clamp(.875rem, 4vw, 2rem);
+}
+.menu-illustration-band-inner {
+  width: min(100%, 52rem);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(.5rem, 4vw, 2.5rem);
+}
+.menu-illustration-band img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
