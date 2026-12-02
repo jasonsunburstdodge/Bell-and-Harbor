@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-02T21:24:15.272Z",
-  "sourceCommit": "7473d444bf631bf3e9a8fff8e995216e589bc822",
+  "capturedAt": "2026-12-02T21:38:22.337Z",
+  "sourceCommit": "71a1960030f021b72c953112f3e8b30ebcd03367",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
