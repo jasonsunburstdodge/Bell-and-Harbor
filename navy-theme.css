@@ -133,7 +133,7 @@ body.lakeside-inner #cal-grid .day {
   color: var(--bh-theme-gold);
 }
 
-/* Dark coffee and a fine, notched gold frame echo the printed cocktail menu. */
+/* Coffee brown buttons with straight gold outlines. */
 body:is(.lakeside-redesign,.lakeside-inner) {
   --bh-theme-coffee: #382b23;
   --bh-theme-coffee-active: #4b392b;
@@ -146,6 +146,8 @@ body:is(.lakeside-redesign,.lakeside-inner) :is(
 ) {
   background: var(--bh-theme-coffee);
   border: 1px solid var(--bh-theme-gold);
+  border-radius: 0;
+  border-image: none;
   box-shadow: none;
 }
 body:is(.lakeside-redesign,.lakeside-inner) :is(
@@ -156,20 +158,6 @@ body:is(.lakeside-redesign,.lakeside-inner) :is(
   background: var(--bh-theme-coffee-active);
   border-color: var(--bh-theme-gold);
   box-shadow: none;
-}
-body:is(.lakeside-redesign,.lakeside-inner) :is(
-  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,
-  .menu-switchbar a,.lake-navigation .lake-order
-):not(:disabled) {
-  background: transparent;
-  border-image: url("button-gold-frame.svg") 21 11 fill / 48% 11px stretch;
-  box-shadow: none;
-}
-body:is(.lakeside-redesign,.lakeside-inner) :is(
-  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,
-  .menu-switchbar a,.lake-navigation .lake-order
-):not(:disabled):is(:hover,:focus-visible) {
-  background: transparent;
 }
 body.lakeside-inner :is(.order-bag,.menu-order-preview) button:disabled {
   background: #302921;
