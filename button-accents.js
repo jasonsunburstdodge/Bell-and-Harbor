@@ -22,6 +22,25 @@
     }
     return out;
   }
+  function menuMotif(button) {
+    if (!button.matches('a[href]')) return '';
+    const url = new URL(button.href, location.href);
+    if (url.origin !== location.origin) return '';
+    const path = url.pathname.match(/\/menus(?:\/(main|drinks|kids|desserts))?\/?$/);
+    return path ? (path[1] || 'main') : '';
+  }
+  function moveBelowLabel(art, rects, preferredDrop, height) {
+    art.style.setProperty('--accent-drop', preferredDrop + 'px');
+    const artRect = art.getBoundingClientRect();
+    let drop = preferredDrop;
+    for (const r of rects) {
+      if (r.left < artRect.right + 1 && r.right > artRect.left - 1 &&
+          r.bottom > artRect.top - 2 && r.top < artRect.bottom) {
+        drop = Math.max(drop, Math.ceil(preferredDrop + r.bottom - artRect.top + 2));
+      }
+    }
+    art.style.setProperty('--accent-drop', Math.min(drop,height + 2) + 'px');
+  }
   function render() {
     frame = 0;
     const buttons = Array.from(document.querySelectorAll(selector));
@@ -38,7 +57,7 @@
         art = document.createElement('b');
         art.className = 'bh-button-art';
         art.setAttribute('aria-hidden', 'true');
-        for (const cls of ['bh-button-water','bh-button-cypress bh-button-cypress--left','bh-button-cypress bh-button-cypress--right']) {
+        for (const cls of ['bh-button-water','bh-button-cypress bh-button-cypress--left','bh-button-cypress bh-button-cypress--right','bh-button-menu-motif']) {
           const part = document.createElement('b');
           part.className = cls;
           art.append(part);
@@ -50,7 +69,8 @@
       const compact = box.width < 120 || box.height < 39;
       const generous = box.width >= 210 && box.height >= 44;
       const left = (key & 1) === 0;
-      const both = generous && key % 7 === 0;
+      const dish = menuMotif(button);
+      const both = !dish && generous && key % 7 === 0;
       const n = compact ? 1 : generous ? 1 + ((key >>> 5) % 3) : 1 + ((key >>> 5) % 2);
       for (const [i, tree] of Array.from(art.querySelectorAll('.bh-button-cypress')).entries()) {
         if (!both && (i === 0) !== left) {
@@ -63,17 +83,16 @@
         tree.dataset.count = String(count);
         tree.style.setProperty('--tree-height', h + 'px');
         tree.style.setProperty('--tree-width', (h * [0,.86,1.11,1.3][count]) + 'px');
-        const baseDrop = compact ? 7 : 9;
-        tree.style.setProperty('--tree-drop', baseDrop + 'px');
-        const treeRect = tree.getBoundingClientRect();
-        let drop = baseDrop;
-        for (const r of rects) {
-          if (r.left < treeRect.right + 1 && r.right > treeRect.left - 1 &&
-              r.bottom > treeRect.top - 2 && r.top < treeRect.bottom) {
-            drop = Math.max(drop, Math.ceil(baseDrop + r.bottom - treeRect.top + 2));
-          }
-        }
-        tree.style.setProperty('--tree-drop', Math.min(drop,h + 2) + 'px');
+        moveBelowLabel(tree, rects, compact ? 7 : 9, h);
+      }
+      const motif = art.querySelector('.bh-button-menu-motif');
+      motif.hidden = !dish;
+      if (dish) {
+        const h = compact ? 23 : generous ? 35 : 29;
+        motif.dataset.dish = dish;
+        motif.dataset.side = left ? 'right' : 'left';
+        motif.style.setProperty('--motif-height', h + 'px');
+        moveBelowLabel(motif, rects, compact ? 6 : 8, h);
       }
     });
   }
