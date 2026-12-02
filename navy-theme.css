@@ -169,7 +169,7 @@ body.lakeside-inner :is(.order-bag,.menu-order-preview) button:disabled {
   border-color: var(--bh-theme-line);
 }
 
-/* Printed-menu title treatment: warm white serif caps between fine gold rules. */
+/* Printed-menu title treatment: gold section headings and warm-white hero titles. */
 body:is(.lakeside-redesign,.lakeside-inner) {
   --bh-theme-title: #f8e9c6;
 }
@@ -181,7 +181,15 @@ body.lakeside-inner #cal-title {
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: .095em;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main h1 {
   color: var(--bh-theme-title);
+}
+body:is(.lakeside-redesign,.lakeside-inner) main h2,
+body:is(.lakeside-redesign,.lakeside-inner) .bh-sitemap h2,
+body.lakeside-inner #event-list h2,
+body.lakeside-inner #cal-title {
+  color: var(--bh-theme-gold);
 }
 body:is(.lakeside-redesign,.lakeside-inner) :is(
   .page-hero h1,.menu-category-heading h2,.menu-overview-cards .card h2,
@@ -231,14 +239,14 @@ body.lakeside-redesign .lake-hero-centered h1::after {
   flex-basis: 14px;
 }
 body.lakeside-redesign .lake-events .lake-events-copy h2 {
-  color: var(--bh-theme-title);
+  color: var(--bh-theme-gold);
   white-space: nowrap;
   font-size: clamp(11px, 3.9cqw, 35px);
   letter-spacing: .05em;
 }
 body.lakeside-inner .menu-overview-cards .card h2,
 body.lakeside-inner .split > .panel:first-child:not(form) h2 {
-  color: var(--bh-theme-title);
+  color: var(--bh-theme-gold);
 }
 @media (max-width: 570px) {
   body.lakeside-redesign .lake-video-hero h1.lake-video-heading {
