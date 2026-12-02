@@ -58,18 +58,19 @@
           continue;
         }
         tree.hidden = false;
-        const h = compact ? 11 + ((key >>> 3) % 4) : 15 + ((key >>> 3) % (generous ? 7 : 4));
+        const h = compact ? 20 + ((key >>> 3) % 5) : 28 + ((key >>> 3) % (generous ? 12 : 7));
         const count = both && i === 1 ? 1 : n;
         tree.dataset.count = String(count);
         tree.style.setProperty('--tree-height', h + 'px');
         tree.style.setProperty('--tree-width', (h * [0,.86,1.11,1.3][count]) + 'px');
-        tree.style.setProperty('--tree-drop', (compact ? 5 : 6) + 'px');
+        const baseDrop = compact ? 7 : 9;
+        tree.style.setProperty('--tree-drop', baseDrop + 'px');
         const treeRect = tree.getBoundingClientRect();
-        let drop = compact ? 5 : 6;
+        let drop = baseDrop;
         for (const r of rects) {
           if (r.left < treeRect.right + 1 && r.right > treeRect.left - 1 &&
               r.bottom > treeRect.top - 2 && r.top < treeRect.bottom) {
-            drop = Math.max(drop, Math.ceil(drop + r.bottom - treeRect.top + 2));
+            drop = Math.max(drop, Math.ceil(baseDrop + r.bottom - treeRect.top + 2));
           }
         }
         tree.style.setProperty('--tree-drop', Math.min(drop,h + 2) + 'px');

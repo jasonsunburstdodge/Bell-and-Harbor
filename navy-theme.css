@@ -461,13 +461,15 @@ body.lakeside-redesign .lake-quick-actions a {
 .bh-button-art > .bh-button-water {
   position: absolute;
   top: calc(100% + 2px);
-  inset-inline: 9%;
-  height: 7px;
-  opacity: .51;
+  inset-inline: 3%;
+  height: 16px;
+  opacity: .8;
   background:
-    linear-gradient(90deg, transparent, #66939b44 26%, #a5b6a148 50%, #66939b44 72%, transparent) 0 0 / 100% 1px no-repeat,
-    linear-gradient(90deg, transparent, #719da34a, transparent) center 3px / 76% 1px no-repeat,
-    linear-gradient(90deg, transparent, #ad845a25, transparent) center 6px / 51% 1px no-repeat;
+    linear-gradient(90deg, transparent, #66939b5a 24%, #b3c4ac6f 50%, #66939b5a 76%, transparent) 0 0 / 100% 2px no-repeat,
+    linear-gradient(90deg, transparent, #648f9a5c 38%, #86adb068 55%, transparent) center 4px / 92% 2px no-repeat,
+    linear-gradient(90deg, transparent, #49768050 30%, #a78d6548 63%, transparent) center 8px / 81% 1px no-repeat,
+    linear-gradient(90deg, transparent, #719da34a, transparent) center 11px / 63% 2px no-repeat,
+    linear-gradient(90deg, transparent, #ad845a32, transparent) center 15px / 49% 1px no-repeat;
 }
 .bh-button-art > .bh-button-cypress {
   position: absolute;
@@ -487,8 +489,8 @@ body.lakeside-redesign .lake-quick-actions a {
   position: absolute;
   top: 92%;
   inset-inline: 0;
-  height: 6px;
-  opacity: .22;
+  height: 13px;
+  opacity: .32;
   background-image: inherit;
   background-position: center;
   background-size: 80% 120%;
