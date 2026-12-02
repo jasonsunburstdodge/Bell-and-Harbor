@@ -1,15 +1,23 @@
 (() => {
   const headings = Array.from(document.querySelectorAll('main h2, main .page-hero h1'));
   const labels = headings.map(heading => {
-    const span = document.createElement('span');
-    span.className = 'bh-title-label';
-    const text = heading.tagName === 'H2' ? document.createElement('span') : null;
-    if (text) {
-      text.className = 'bh-title-text';
-      text.append(...heading.childNodes);
-      span.append(text);
-    } else span.append(...heading.childNodes);
-    heading.append(span);
+    let span = heading.querySelector(':scope > .bh-title-label');
+    if (!span) {
+      span = document.createElement('span');
+      span.className = 'bh-title-label';
+      span.append(...heading.childNodes);
+      heading.append(span);
+    }
+    let text = null;
+    if (heading.tagName === 'H2') {
+      text = span.querySelector(':scope > .bh-title-text');
+      if (!text) {
+        text = document.createElement('span');
+        text.className = 'bh-title-text';
+        text.append(...span.childNodes);
+        span.append(text);
+      }
+    }
     heading.dataset.fittedTitle = '';
     return [heading, span, text];
   });
