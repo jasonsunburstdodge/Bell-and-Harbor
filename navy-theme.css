@@ -135,8 +135,13 @@ body.lakeside-inner #cal-grid .day {
 
 /* Coffee brown buttons with straight gold outlines. */
 body:is(.lakeside-redesign,.lakeside-inner) {
-  --bh-theme-coffee: #382b23;
-  --bh-theme-coffee-active: #4b392b;
+  /* Brown samples from the original Bell and Harbor mark. */
+  --bh-theme-brown-dark: #322117;
+  --bh-theme-brown-mid: #442d1f;
+  --bh-theme-brown-light: #5d412b;
+  --bh-theme-coffee: linear-gradient(150deg, var(--bh-theme-brown-light), var(--bh-theme-brown-dark));
+  --bh-theme-coffee-active: linear-gradient(150deg, var(--bh-theme-brown-light), var(--bh-theme-brown-mid));
+  --bh-theme-coffee-muted: linear-gradient(150deg, var(--bh-theme-brown-mid), var(--bh-theme-brown-dark));
 }
 body:is(.lakeside-redesign,.lakeside-inner) :is(
   .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,button.button,.button.outline,
@@ -160,7 +165,7 @@ body:is(.lakeside-redesign,.lakeside-inner) :is(
   box-shadow: none;
 }
 body.lakeside-inner :is(.order-bag,.menu-order-preview) button:disabled {
-  background: #302921;
+  background: var(--bh-theme-coffee-muted);
   border-color: var(--bh-theme-line);
 }
 
@@ -264,7 +269,7 @@ body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not
 }
 body:is(.lakeside-redesign,.lakeside-inner) main button:disabled {
   border-color: var(--bh-theme-gold);
-  background: #302921;
+  background: var(--bh-theme-coffee-muted);
   color: #dbe4ed !important;
 }
 body.lakeside-redesign main a.lake-kids,
