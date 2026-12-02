@@ -1,0 +1,259 @@
+/* Shared Bell and Harbor palette. Keep media and page geometry unchanged. */
+body:is(.lakeside-redesign,.lakeside-inner) {
+  --bh-theme-base: #002140;
+  --bh-theme-raised: #0b2c4b;
+  --bh-theme-active: #153955;
+  --bh-theme-white: #fff;
+  --bh-theme-gold: #efb345;
+  --bh-theme-line: #8e713e;
+  color-scheme: dark;
+  background: var(--bh-theme-base);
+  color: var(--bh-theme-white);
+}
+
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  main,.lake-header,.home-village-header,.lake-navigation,.lake-hero,
+  .lake-hero-copy,.lake-intro,.lake-ribbon,.lake-menu-events,.lake-menu-stripe,
+  .lake-events,.lake-visit-band,.lake-quick-actions,.lake-footer,
+  .page-hero,.hero-text-panel,.menu-switchbar
+) {
+  background: var(--bh-theme-base);
+  color: var(--bh-theme-white);
+}
+
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .card,.menu-overview-cards .card-body,.panel,.notice,.choice,.map-placeholder,
+  .menu-order-preview,.order-bag,.filters,.tabs,.mobile-menu-picker
+),
+body.lakeside-inner :is(#event-calendar,#event-list) {
+  background: var(--bh-theme-raised);
+  color: var(--bh-theme-white);
+  border-color: var(--bh-theme-line);
+}
+body.lakeside-inner :is(.split) > .panel:first-child:not(form),
+body.lakeside-inner .menu-overview-cards .card {
+  background: var(--bh-theme-raised);
+  color: var(--bh-theme-white);
+}
+body.lakeside-inner :is(.menu-group,.menu-dish,.order-preview-note,.order-categories a) {
+  background: transparent;
+  color: var(--bh-theme-white);
+  border-color: var(--bh-theme-line);
+}
+body.lakeside-inner :is(.menu-group:nth-of-type(even),.order-preview .menu-group,.order-preview .menu-dish) {
+  background: transparent;
+}
+body.lakeside-inner :is(.menu-group h2,.menu-dish h3,.menu-price,.menu-item strong,.menu-option),
+body.lakeside-inner.menu-page :is(.menu-dish h3,.menu-price,.menu-option),
+body.lakeside-inner :is(.card h2,.section h2,.panel h2,.panel h3,.page-hero h1,.eyebrow),
+body.lakeside-inner .menu-overview-cards .card h2,
+body.lakeside-inner .split > .panel:first-child:not(form) :is(h2,h3),
+body.lakeside-inner #event-list h2,
+body.lakeside-inner :is(.order-bag-icon,.order-bag h2,.order-menu-title h2,.menu-order-preview h2),
+body.lakeside-redesign :is(.lake-video-hero h1.lake-video-heading,.lake-events h2,.lake-feature h2,.lake-kids) {
+  color: var(--bh-theme-gold);
+}
+body.lakeside-inner :is(
+  .menu-group p,.menu-item span,.card p,.page-hero p,.page-hero p.menu-hero-prompt,
+  .panel p,.field label,.status,.mobile-menu-picker summary
+),
+body.lakeside-inner.menu-page :is(.menu-description,.menu-section-note),
+body.lakeside-inner .menu-overview-cards .card p,
+body.lakeside-inner .split > .panel:first-child:not(form) :is(p,.status) {
+  color: var(--bh-theme-white);
+}
+body.lakeside-inner.menu-page .menu-dish .menu-price,
+body.lakeside-inner :is(.card-link,.menu-overview-cards .card-link,.menu-preview-view,.order-categories a),
+body.lakeside-redesign .lake-events a {
+  color: var(--bh-theme-gold);
+}
+
+body:is(.lakeside-redesign,.lakeside-inner) .lake-header .lake-navigation a {
+  color: var(--bh-theme-gold);
+  text-shadow: none;
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(.lake-header .lake-menu-toggle,.skip) {
+  background: var(--bh-theme-base);
+  border-color: var(--bh-theme-gold);
+  color: var(--bh-theme-white);
+}
+body:is(.lakeside-redesign,.lakeside-inner) .lake-header .lake-menu-toggle span {
+  background: var(--bh-theme-gold);
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,button.button,
+  .button.outline,.lake-navigation .lake-order,.menu-switchbar a,
+  .menu-links a,.filters button,.tabs button,.order-mode button,
+  .menu-order-preview button,.menu-preview-add,.menu-bag-shortcut,.order-bag button
+) {
+  background: var(--bh-theme-raised);
+  border-color: var(--bh-theme-gold);
+  color: var(--bh-theme-white) !important;
+}
+
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,.menu-switchbar a,
+  .menu-links a,.filters button,.tabs button,.order-mode button,
+  .menu-order-preview button,.menu-preview-add,.order-categories a,.lake-navigation .lake-order
+):is(:hover,:focus-visible,.active,[aria-pressed=true],[aria-current=page]),
+body.lakeside-inner .choice[aria-pressed=true] {
+  background: var(--bh-theme-active);
+  color: var(--bh-theme-gold) !important;
+}
+body.lakeside-redesign .lake-feature:hover {
+  background: var(--bh-theme-raised);
+}
+body.lakeside-inner :is(.order-bag,.menu-order-preview) button:disabled {
+  background: var(--bh-theme-base);
+  color: #dbe4ed !important;
+  border-color: var(--bh-theme-line);
+}
+body:is(.lakeside-redesign,.lakeside-inner) :focus-visible {
+  outline: 2px solid var(--bh-theme-gold);
+  outline-offset: 3px;
+}
+
+body.lakeside-inner .field :is(input,select,textarea) {
+  background: var(--bh-theme-base);
+  color: var(--bh-theme-white);
+  border-color: var(--bh-theme-line);
+}
+body.lakeside-inner .field :is(input,textarea)::placeholder {
+  color: #dbe4ed;
+}
+body.lakeside-inner #cal-grid {
+  background: var(--bh-theme-line);
+}
+body.lakeside-inner #cal-grid span {
+  background: var(--bh-theme-base);
+  color: var(--bh-theme-white);
+}
+body.lakeside-inner #cal-grid .day {
+  background: var(--bh-theme-raised);
+  color: var(--bh-theme-gold);
+}
+
+/* Dark coffee and a fine, notched gold frame echo the printed cocktail menu. */
+body:is(.lakeside-redesign,.lakeside-inner) {
+  --bh-theme-coffee: #382b23;
+  --bh-theme-coffee-active: #4b392b;
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,button.button,.button.outline,
+  .lake-navigation .lake-order,.menu-switchbar a,.menu-links a,.filters button,.tabs button,
+  .order-mode button,.menu-order-preview button,.menu-preview-add,.menu-bag-shortcut,
+  .order-bag button,.lake-header .lake-menu-toggle
+) {
+  background: var(--bh-theme-coffee);
+  border: 1px solid var(--bh-theme-gold);
+  box-shadow: none;
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,.menu-switchbar a,
+  .menu-links a,.filters button,.tabs button,.order-mode button,
+  .menu-order-preview button,.menu-preview-add,.lake-navigation .lake-order
+):is(:hover,:focus-visible,.active,[aria-pressed=true],[aria-current=page]) {
+  background: var(--bh-theme-coffee-active);
+  border-color: var(--bh-theme-gold);
+  box-shadow: none;
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,
+  .menu-switchbar a,.lake-navigation .lake-order
+):not(:disabled) {
+  background: transparent;
+  border-image: url("button-gold-frame.svg") 21 11 fill / 48% 11px stretch;
+  box-shadow: none;
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .lake-cta,.lake-feature-button,.lake-quick-actions a,.button,
+  .menu-switchbar a,.lake-navigation .lake-order
+):not(:disabled):is(:hover,:focus-visible) {
+  background: transparent;
+}
+body.lakeside-inner :is(.order-bag,.menu-order-preview) button:disabled {
+  background: #302921;
+  border-color: var(--bh-theme-line);
+}
+
+/* Printed-menu title treatment: warm white serif caps between fine gold rules. */
+body:is(.lakeside-redesign,.lakeside-inner) {
+  --bh-theme-title: #f8e9c6;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main :is(h1,h2),
+body:is(.lakeside-redesign,.lakeside-inner) .bh-sitemap h2,
+body.lakeside-inner #event-list h2,
+body.lakeside-inner #cal-title {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .095em;
+  color: var(--bh-theme-title);
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .page-hero h1,.menu-category-heading h2,.menu-overview-cards .card h2,
+  .section h2,.panel h2,.order-menu-title h2,.menu-order-preview h2,
+  .lake-feature h2,.lake-events-copy h2,.lake-hero-centered h1
+) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 1vw, 15px);
+  line-height: 1.17;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .page-hero h1,.menu-category-heading h2,.menu-overview-cards .card h2,
+  .section h2,.panel h2,.order-menu-title h2,.menu-order-preview h2,
+  .lake-feature h2,.lake-events-copy h2,.lake-hero-centered h1
+)::before,
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .page-hero h1,.menu-category-heading h2,.menu-overview-cards .card h2,
+  .section h2,.panel h2,.order-menu-title h2,.menu-order-preview h2,
+  .lake-feature h2,.lake-events-copy h2,.lake-hero-centered h1
+)::after {
+  content: "";
+  display: block;
+  flex: 0 0 clamp(12px, 2.8vw, 42px);
+  height: 1px;
+  background: linear-gradient(90deg, #80602e, #efb345);
+}
+body:is(.lakeside-redesign,.lakeside-inner) :is(
+  .page-hero h1,.menu-category-heading h2,.menu-overview-cards .card h2,
+  .section h2,.panel h2,.order-menu-title h2,.menu-order-preview h2,
+  .lake-feature h2,.lake-events-copy h2,.lake-hero-centered h1
+)::after {
+  transform: scaleX(-1);
+}
+body.lakeside-inner .page-hero h1 {font-size: clamp(26px, 4vw, 52px);}
+body.lakeside-redesign .lake-video-hero h1.lake-video-heading {
+  color: var(--bh-theme-title);
+  letter-spacing: .035em;
+}
+body.lakeside-redesign .lake-hero-centered h1::before,
+body.lakeside-redesign .lake-hero-centered h1::after {
+  flex-basis: 14px;
+}
+body.lakeside-redesign .lake-events .lake-events-copy h2 {
+  color: var(--bh-theme-title);
+  white-space: nowrap;
+  font-size: clamp(11px, 3.9cqw, 35px);
+  letter-spacing: .05em;
+}
+body.lakeside-inner .menu-overview-cards .card h2,
+body.lakeside-inner .split > .panel:first-child:not(form) h2 {
+  color: var(--bh-theme-title);
+}
+@media (max-width: 570px) {
+  body.lakeside-redesign .lake-video-hero h1.lake-video-heading {
+    font-size: clamp(13px, 4vw, 21px);
+    letter-spacing: .015em;
+  }
+  body.lakeside-inner .menu-overview-cards .card h2,
+  body.lakeside-inner .menu-category-heading h2 {
+    font-size: clamp(23px, 7vw, 34px);
+  }
+}

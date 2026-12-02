@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 44">
+  <defs>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#40332a"/>
+      <stop offset="1" stop-color="#2c221d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f6c86d"/>
+      <stop offset="1" stop-color="#bd812b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#coffee)" stroke="url(#gold)" stroke-width="1.8" stroke-linejoin="round"
+        d="M10 2H74L76 8 80 10 83 22 80 34 76 36 74 42H10L8 36 4 34 1 22 4 10 8 8Z"/>
+</svg>
