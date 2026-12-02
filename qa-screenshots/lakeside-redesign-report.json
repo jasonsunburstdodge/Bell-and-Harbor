@@ -1,7 +1,9 @@
 {
-  "capturedAt": "2026-12-02T00:32:41.121Z",
+  "capturedAt": "2026-12-02T19:04:30.830Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
-  "issues": [],
+  "issues": [
+    "mobile horizontal overflow"
+  ],
   "screenshots": {
     "concept-desktop": {
       "header": {
@@ -45,25 +47,25 @@
         "x": 0,
         "y": 1426,
         "w": 1024,
-        "h": 428
+        "h": 394
       },
       "events": {
         "x": 0,
-        "y": 1854,
+        "y": 1820,
         "w": 1024,
         "h": 331
       },
       "footer": {
         "x": 0,
-        "y": 2185,
+        "y": 2151,
         "w": 1024,
-        "h": 646
+        "h": 742
       },
       "body": {
         "x": 0,
         "y": 0,
         "w": 1024,
-        "h": 2831
+        "h": 2893
       },
       "imageStatus": [
         {
@@ -102,9 +104,9 @@
       "overflow": false,
       "brandline": {
         "x": 33,
-        "y": 132,
+        "y": 93,
         "w": 234,
-        "h": 102
+        "h": 179
       },
       "introSecond": null,
       "width": 1024,
@@ -165,13 +167,13 @@
         "x": 0,
         "y": 2601,
         "w": 1440,
-        "h": 647
+        "h": 744
       },
       "body": {
         "x": 0,
         "y": 0,
         "w": 1440,
-        "h": 3248
+        "h": 3345
       },
       "imageStatus": [
         {
@@ -210,9 +212,9 @@
       "overflow": false,
       "brandline": {
         "x": 68,
-        "y": 142,
+        "y": 97,
         "w": 416,
-        "h": 180
+        "h": 270
       },
       "introSecond": null,
       "width": 1440,
@@ -236,13 +238,13 @@
         "x": 0,
         "y": 100,
         "w": 390,
-        "h": 439
+        "h": 451
       },
       "heroCopy": {
         "x": 0,
         "y": 319,
-        "w": 390,
-        "h": 219
+        "w": 411,
+        "h": 231
       },
       "heroImage": {
         "x": 0,
@@ -253,33 +255,33 @@
       "ribbon": null,
       "intro": {
         "x": 0,
-        "y": 676,
+        "y": 688,
         "w": 390,
         "h": 558
       },
       "menu": {
         "x": 0,
-        "y": 1234,
+        "y": 1246,
         "w": 390,
-        "h": 684
+        "h": 638
       },
       "events": {
         "x": 0,
-        "y": 1918,
+        "y": 1884,
         "w": 390,
-        "h": 478
+        "h": 468
       },
       "footer": {
         "x": 0,
-        "y": 2396,
+        "y": 2352,
         "w": 390,
-        "h": 566
+        "h": 564
       },
       "body": {
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 2962
+        "h": 2916
       },
       "imageStatus": [
         {
@@ -315,12 +317,12 @@
           "loaded": true
         }
       ],
-      "overflow": false,
+      "overflow": true,
       "brandline": {
-        "x": 15,
-        "y": 342,
-        "w": 360,
-        "h": 84
+        "x": 44,
+        "y": 339,
+        "w": 324,
+        "h": 91
       },
       "introSecond": null,
       "width": 390,
@@ -458,9 +460,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      119.84,
-      94.38,
-      88.42
+      121.87,
+      98.3,
+      92.58
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
