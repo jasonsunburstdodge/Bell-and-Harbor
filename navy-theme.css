@@ -403,3 +403,36 @@ body:is(.lakeside-redesign,.lakeside-inner) .lake-navigation .lake-order::after 
 body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not(.lake-video-location a) {
   text-decoration: none;
 }
+
+/* Section titles use one responsive size, distinct from page and dish titles. */
+body:is(.lakeside-redesign,.lakeside-inner) main h2 {
+  font-size: clamp(15px, calc(11px + 1.3vw), 27px) !important;
+  line-height: 1.2;
+  letter-spacing: .065em;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main h2[data-fitted-title] > .bh-title-label {
+  display: inline-flex;
+  justify-content: center;
+  overflow: clip;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main h2 .bh-title-text {
+  flex: none;
+  transform: scaleX(var(--bh-title-compression, 1));
+}
+@media (min-width: 851px) and (max-width: 1160px) {
+  body.lakeside-redesign .lake-menu-stripe .lake-feature {
+    grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+  }
+}
+
+/* Give longer single-line titles room between the heading rules. */
+body:is(.lakeside-redesign,.lakeside-inner) main :is(.menu-category-heading h2,.lake-events-copy h2)::before,
+body:is(.lakeside-redesign,.lakeside-inner) main :is(.menu-category-heading h2,.lake-events-copy h2)::after {
+  flex-basis: clamp(6px, 1vw, 18px);
+}
+/* Eyebrow labels remain, without their separate gold line. */
+body.lakeside-inner .page-hero .eyebrow::before,
+body.lakeside-inner .page-hero .eyebrow::after {
+  content: none;
+  display: none;
+}

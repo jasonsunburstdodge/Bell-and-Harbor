@@ -3,16 +3,30 @@
   const labels = headings.map(heading => {
     const span = document.createElement('span');
     span.className = 'bh-title-label';
-    span.append(...heading.childNodes);
+    const text = heading.tagName === 'H2' ? document.createElement('span') : null;
+    if (text) {
+      text.className = 'bh-title-text';
+      text.append(...heading.childNodes);
+      span.append(text);
+    } else span.append(...heading.childNodes);
     heading.append(span);
     heading.dataset.fittedTitle = '';
-    return [heading, span];
+    return [heading, span, text];
   });
   let pending = 0;
   function fit() {
     pending = 0;
-    for (const [heading, span] of labels) {
+    for (const [heading, span, text] of labels) {
       if (!heading.getClientRects().length) continue;
+      if (text) {
+        text.style.removeProperty('--bh-title-compression');
+        const naturalWidth = text.getBoundingClientRect().width;
+        const availableWidth = span.getBoundingClientRect().width;
+        if (naturalWidth > availableWidth && availableWidth > 0) {
+          text.style.setProperty('--bh-title-compression', String((availableWidth - .5) / naturalWidth));
+        }
+        continue;
+      }
       heading.style.removeProperty('font-size');
       const base = parseFloat(getComputedStyle(heading).fontSize);
       const range = document.createRange();
