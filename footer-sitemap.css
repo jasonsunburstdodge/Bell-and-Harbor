@@ -10,3 +10,13 @@ footer.bh-sitemap a:hover{text-decoration:underline;text-underline-offset:4px;co
 @media(max-width:650px){footer.bh-sitemap{padding:28px 20px}.bh-sitemap-inner{grid-template-columns:1fr;gap:22px}.bh-sitemap nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}footer.bh-sitemap a{min-height:44px;font-size:14px}.bh-sitemap h2{font-size:19px}}
 /* The existing mobile toggle keeps its dimensions, behavior and hit area. */
 @media(max-width:850px){.lake-header .lake-menu-toggle{background:#002140;border-color:#efb345}.lake-header .lake-menu-toggle span{background:#efb345}}
+
+.bh-footer-panorama {
+  width: min(100%, 54rem);
+  margin: 0 auto clamp(1rem, 3vw, 2rem);
+}
+.bh-footer-panorama img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
