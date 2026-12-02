@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36">
+  <view id="single" viewBox="0 0 31 36"/>
+  <view id="pair" viewBox="32 0 40 36"/>
+  <view id="grove" viewBox="73 0 47 36"/>
+  <defs>
+    <linearGradient id="foliage" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#789358"/>
+      <stop offset=".48" stop-color="#48643b"/>
+      <stop offset="1" stop-color="#2b462c"/>
+    </linearGradient>
+    <g id="tree">
+      <path d="M8 29v3" stroke="#876748" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M8 .6C9 4 10.1 7 10.7 11.4C11 13.9 12.5 16.1 12.6 20C12.8 23.4 14.1 28.2 11.9 30C9.2 31.7 6.3 31.1 4.7 29.3C3.7 27.7 4.5 24.2 4.5 20.9C4.3 17.6 5.7 13.6 5.6 11C6 7.2 6.9 3.1 8 .6Z" fill="url(#foliage)" stroke="#395034" stroke-width=".65"/>
+      <path d="M7.9 5C7.4 10 6.8 14.4 6.9 18.8M6.8 20.4c.2 3-.6 5.3-.2 7.2" fill="none" stroke="#91a16a" stroke-opacity=".6" stroke-width=".65" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#tree" transform="translate(7 1)"/>
+  <use href="#tree" transform="translate(39 11) scale(.68)"/>
+  <use href="#tree" transform="translate(50 0) scale(1.03)"/>
+  <use href="#tree" transform="translate(77 11) scale(.68)"/>
+  <use href="#tree" transform="translate(87 0) scale(1.04)"/>
+  <use href="#tree" transform="translate(98 7) scale(.82)"/>
+</svg>

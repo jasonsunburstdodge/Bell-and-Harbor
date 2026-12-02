@@ -449,3 +449,50 @@ body.lakeside-redesign .lake-quick-actions a {
     flex: 1 0 100%;
   }
 }
+
+/* Small cypresses and a very light water reflection repeat the logo's lakeside motif. */
+:where(.bh-button-planted) {position: relative;}
+.bh-button-art {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: inherit;
+}
+.bh-button-art > .bh-button-water {
+  position: absolute;
+  top: calc(100% + 2px);
+  inset-inline: 9%;
+  height: 7px;
+  opacity: .51;
+  background:
+    linear-gradient(90deg, transparent, #66939b44 26%, #a5b6a148 50%, #66939b44 72%, transparent) 0 0 / 100% 1px no-repeat,
+    linear-gradient(90deg, transparent, #719da34a, transparent) center 3px / 76% 1px no-repeat,
+    linear-gradient(90deg, transparent, #ad845a25, transparent) center 6px / 51% 1px no-repeat;
+}
+.bh-button-art > .bh-button-cypress {
+  position: absolute;
+  bottom: calc(-1 * var(--tree-drop));
+  width: var(--tree-width);
+  height: var(--tree-height);
+  background: url("button-cypresses.svg#single") center / contain no-repeat;
+  filter: drop-shadow(0 1px 1px rgb(0 12 18 / 45%));
+}
+.bh-button-art > .bh-button-cypress[hidden] {display: none;}
+.bh-button-art > .bh-button-cypress[data-count="2"] {background-image: url("button-cypresses.svg#pair");}
+.bh-button-art > .bh-button-cypress[data-count="3"] {background-image: url("button-cypresses.svg#grove");}
+.bh-button-cypress--left {left: 1px;}
+.bh-button-cypress--right {right: 1px;transform: scaleX(-1);}
+.bh-button-cypress::after {
+  content: "";
+  position: absolute;
+  top: 92%;
+  inset-inline: 0;
+  height: 6px;
+  opacity: .22;
+  background-image: inherit;
+  background-position: center;
+  background-size: 80% 120%;
+  background-repeat: no-repeat;
+  transform: scaleY(-1);
+  mask-image: linear-gradient(to top, #000, transparent);
+}
