@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T00:26:59.451Z",
+  "capturedAt": "2026-12-02T00:32:41.121Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
   "issues": [],
   "screenshots": {
@@ -379,7 +379,21 @@
         "redesignBody": true,
         "nav": true,
         "stylesheet": true,
-        "title": "Kids Menu & Kids Cocktails",
+        "title": "Kids Menu",
+        "oldLogo": false,
+        "oldPalette": false
+      },
+      "errors": []
+    },
+    {
+      "route": "menus/desserts/",
+      "status": 200,
+      "details": {
+        "header": true,
+        "redesignBody": true,
+        "nav": true,
+        "stylesheet": true,
+        "title": "Dessert Menu",
         "oldLogo": false,
         "oldPalette": false
       },
@@ -444,9 +458,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      119.95,
-      94.49,
-      88.56
+      119.84,
+      94.38,
+      88.42
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
