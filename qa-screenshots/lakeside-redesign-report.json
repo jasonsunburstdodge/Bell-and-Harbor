@@ -1,9 +1,7 @@
 {
-  "capturedAt": "2026-12-02T19:04:30.830Z",
+  "capturedAt": "2026-12-02T19:13:19.623Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
-  "issues": [
-    "mobile horizontal overflow"
-  ],
+  "issues": [],
   "screenshots": {
     "concept-desktop": {
       "header": {
@@ -47,17 +45,17 @@
         "x": 0,
         "y": 1426,
         "w": 1024,
-        "h": 394
+        "h": 390
       },
       "events": {
         "x": 0,
-        "y": 1820,
+        "y": 1815,
         "w": 1024,
         "h": 331
       },
       "footer": {
         "x": 0,
-        "y": 2151,
+        "y": 2146,
         "w": 1024,
         "h": 742
       },
@@ -65,7 +63,7 @@
         "x": 0,
         "y": 0,
         "w": 1024,
-        "h": 2893
+        "h": 2888
       },
       "imageStatus": [
         {
@@ -104,7 +102,7 @@
       "overflow": false,
       "brandline": {
         "x": 33,
-        "y": 93,
+        "y": 99,
         "w": 234,
         "h": 179
       },
@@ -243,7 +241,7 @@
       "heroCopy": {
         "x": 0,
         "y": 319,
-        "w": 411,
+        "w": 390,
         "h": 231
       },
       "heroImage": {
@@ -269,11 +267,11 @@
         "x": 0,
         "y": 1884,
         "w": 390,
-        "h": 468
+        "h": 470
       },
       "footer": {
         "x": 0,
-        "y": 2352,
+        "y": 2354,
         "w": 390,
         "h": 564
       },
@@ -281,7 +279,7 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 2916
+        "h": 2918
       },
       "imageStatus": [
         {
@@ -317,9 +315,9 @@
           "loaded": true
         }
       ],
-      "overflow": true,
+      "overflow": false,
       "brandline": {
-        "x": 44,
+        "x": 33,
         "y": 339,
         "w": 324,
         "h": 91
@@ -460,9 +458,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      121.87,
-      98.3,
-      92.58
+      121.2,
+      97.58,
+      91.67
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
