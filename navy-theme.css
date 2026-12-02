@@ -245,3 +245,144 @@ body.lakeside-inner .split > .panel:first-child:not(form) h2 {
     font-size: clamp(23px, 7vw, 34px);
   }
 }
+
+/* Keep navigation links semantic, with the same button treatment in page content. */
+body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not(.page-hero *,.lake-hero *) {
+  background: var(--bh-theme-coffee);
+  border: 1px solid var(--bh-theme-gold);
+  border-radius: 0;
+  border-image: none;
+  color: var(--bh-theme-white) !important;
+  box-shadow: none;
+  text-decoration: none;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not(.page-hero *,.lake-hero *):is(
+  :hover,:focus-visible,.active,[aria-pressed=true],[aria-current=page]
+) {
+  background: var(--bh-theme-coffee-active);
+  color: var(--bh-theme-gold) !important;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main button:disabled {
+  border-color: var(--bh-theme-gold);
+  background: #302921;
+  color: #dbe4ed !important;
+}
+body.lakeside-redesign main a.lake-kids,
+body.lakeside-inner main .menu-overview-cards a.card-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 44px;
+  padding: 9px 16px;
+}
+body.lakeside-inner main details > summary {
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main [data-fitted-title] {
+  min-inline-size: 0;
+  max-inline-size: none !important;
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main [data-fitted-title] > .bh-title-label {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  text-wrap: nowrap;
+}
+@media (max-width: 480px) {
+  body:is(.lakeside-redesign,.lakeside-inner) main [data-fitted-title] {
+    letter-spacing: .045em;
+    column-gap: 5px;
+  }
+  body:is(.lakeside-redesign,.lakeside-inner) main [data-fitted-title]::before,
+  body:is(.lakeside-redesign,.lakeside-inner) main [data-fitted-title]::after {
+    flex-basis: 9px;
+  }
+}
+
+/* Allow title fitting inside narrow grid and flex columns without widening the page. */
+body.lakeside-inner :is(.content,.section,.card,.card-body,.panel,.hero-text-panel,.menu-category-heading,.order-browse) {
+  min-inline-size: 0;
+}
+body.lakeside-inner .hero-text-panel {
+  max-inline-size: 100%;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main [data-fitted-title] {
+  inline-size: 100%;
+}
+body.lakeside-inner .order-menu-title h2 {
+  inline-size: auto;
+  flex: 1 1 0;
+}
+body.lakeside-inner .order-preview .menu-category-heading {
+  grid-template-columns: minmax(0,1fr) 35%;
+}
+body.lakeside-inner .order-preview .menu-category-heading h2::before,
+body.lakeside-inner .order-preview .menu-category-heading h2::after,
+body.lakeside-redesign .lake-feature h2::before,
+body.lakeside-redesign .lake-feature h2::after {
+  flex-basis: clamp(7px, 1.1vw, 16px);
+}
+body.lakeside-redesign .lake-events .lake-events-copy h2 {
+  font-size: clamp(12px, 4.1cqw, 35px);
+}
+@media (max-width: 700px) {
+  body.lakeside-inner :is(.content .section,.menu-group,.split,.menu-overview-cards,.order-workspace) {
+    grid-template-columns: minmax(0,1fr);
+  }
+  body.lakeside-inner .order-preview .menu-category-heading {
+    align-items: stretch;
+  }
+}
+@media (max-width: 480px) {
+  body.lakeside-inner .order-menu-title {flex-wrap:wrap;}
+  body.lakeside-inner .order-menu-title h2 {flex-basis:100%;}
+  body.lakeside-redesign .lake-feature h2 {column-gap:4px;letter-spacing:.02em;}
+}
+
+/* Center the linked visit block across the footer, above the sitemap. */
+footer.bh-sitemap .bh-sitemap-inner {
+  grid-template-columns: minmax(0,1fr);
+  gap: clamp(20px, 3vw, 32px);
+}
+footer.bh-sitemap .bh-sitemap-visit {
+  text-align: center;
+}
+footer.bh-sitemap .bh-sitemap-address {
+  display: inline-block;
+  max-width: min(100%, 62ch);
+}
+footer.bh-sitemap nav {
+  justify-self: center;
+  width: min(100%, 36rem);
+}
+footer.bh-sitemap .bh-sitemap-address {
+  color: var(--bh-theme-gold);
+}
+body.lakeside-inner .order-preview .menu-group > .menu-section-note {
+  grid-column: 1;
+}
+body.lakeside-redesign .lake-feature h2 {
+  letter-spacing: .025em;
+  column-gap: 4px;
+}
+body.lakeside-redesign .lake-feature h2::before,
+body.lakeside-redesign .lake-feature h2::after {flex-basis: 6px;}
+@media (max-width: 480px) {
+  body.lakeside-redesign .lake-events .lake-events-copy h2 {
+    font-size: clamp(13px, 4.1cqw, 20px);
+    letter-spacing: .005em;
+    column-gap: 4px;
+  }
+  body.lakeside-redesign .lake-events-copy h2::before,
+  body.lakeside-redesign .lake-events-copy h2::after {flex-basis: 7px;}
+}
+@media (max-width: 360px) {
+  body.lakeside-redesign main .lake-menu-events .lake-feature h2 {column-gap: 2px;}
+  body.lakeside-redesign main .lake-menu-events .lake-feature h2::before,
+  body.lakeside-redesign main .lake-menu-events .lake-feature h2::after {flex-basis: 4px;}
+}

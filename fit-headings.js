@@ -1,0 +1,54 @@
+(() => {
+  const headings = Array.from(document.querySelectorAll('main h2, main .page-hero h1'));
+  const labels = headings.map(heading => {
+    const span = document.createElement('span');
+    span.className = 'bh-title-label';
+    span.append(...heading.childNodes);
+    heading.append(span);
+    heading.dataset.fittedTitle = '';
+    return [heading, span];
+  });
+  let pending = 0;
+  function fit() {
+    pending = 0;
+    for (const [heading, span] of labels) {
+      if (!heading.getClientRects().length) continue;
+      heading.style.removeProperty('font-size');
+      const base = parseFloat(getComputedStyle(heading).fontSize);
+      const range = document.createRange();
+      range.selectNodeContents(span);
+      const available = () => Math.min(heading.clientWidth, span.getBoundingClientRect().width || heading.clientWidth);
+      const fits = () => range.getBoundingClientRect().width <= available() + .15;
+      if (fits()) continue;
+      let low = 10;
+      let high = base;
+      while (high - low > .2) {
+        const size = (low + high) / 2;
+        heading.style.fontSize = size + 'px';
+        if (fits()) low = size;
+        else high = size;
+      }
+      heading.style.fontSize = low.toFixed(2) + 'px';
+    }
+  }
+  function schedule() {
+    if (!pending) pending = requestAnimationFrame(fit);
+  }
+  if ('ResizeObserver' in window) {
+    const widths = new WeakMap();
+    const observer = new ResizeObserver(entries => {
+      let changed = false;
+      for (const entry of entries) {
+        const width = entry.target.getBoundingClientRect().width;
+        if (widths.get(entry.target) !== width) changed = true;
+        widths.set(entry.target, width);
+      }
+      if (changed) schedule();
+    });
+    for (const [heading] of labels) observer.observe(heading);
+  }
+  window.addEventListener('resize', schedule, {passive: true});
+  document.fonts?.ready.then(schedule);
+  document.fonts?.addEventListener('loadingdone', schedule);
+  fit();
+})();
