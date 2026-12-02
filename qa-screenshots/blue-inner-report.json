@@ -1,8 +1,8 @@
 {
-  "capturedAt": "2026-12-02T00:30:26.340Z",
+  "capturedAt": "2026-12-02T20:11:39.394Z",
   "issues": [
     "menus: deployed blue stylesheet not verified",
-    "menus: expected deep navy cards, got rgba(0, 0, 0, 0)",
+    "menus: expected deep navy cards, got rgb(11, 44, 75)",
     "main-menu: deployed blue stylesheet not verified",
     "private-events: deployed blue stylesheet not verified",
     "events: deployed blue stylesheet not verified",
@@ -21,22 +21,22 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": {
-          "background": "rgba(0, 0, 0, 0)",
+          "background": "rgb(11, 44, 75)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(142, 113, 62)"
         },
         "panel": null,
         "menu": null,
@@ -57,24 +57,24 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": null,
         "panel": null,
         "menu": {
           "background": "rgba(0, 0, 0, 0)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64) rgb(0, 33, 64) rgb(155, 191, 208)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255) rgb(255, 255, 255) rgb(155, 191, 208)"
         },
         "header": true,
         "styleHref": "/Bell-and-Harbor/lakeside-inner.css?v=20261119-cool-white-blue",
@@ -93,23 +93,23 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": null,
         "panel": {
-          "background": "rgb(0, 33, 64)",
+          "background": "rgb(11, 44, 75)",
           "backgroundImage": "none",
-          "color": "rgb(242, 248, 252)",
-          "border": "rgb(242, 248, 252)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "menu": null,
         "header": true,
@@ -129,16 +129,16 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": null,
         "panel": null,
@@ -160,23 +160,23 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": null,
         "panel": {
-          "background": "rgb(0, 33, 64)",
+          "background": "rgb(11, 44, 75)",
           "backgroundImage": "none",
-          "color": "rgb(242, 248, 252)",
-          "border": "rgb(242, 248, 252)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "menu": null,
         "header": true,
@@ -196,24 +196,24 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": null,
         "panel": null,
         "menu": {
           "background": "rgba(0, 0, 0, 0)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64) rgb(0, 33, 64) rgb(155, 191, 208)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255) rgb(255, 255, 255) rgb(155, 191, 208)"
         },
         "header": true,
         "styleHref": "/Bell-and-Harbor/lakeside-inner.css?v=20261119-cool-white-blue",
@@ -232,22 +232,22 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": {
-          "background": "rgba(0, 0, 0, 0)",
+          "background": "rgb(11, 44, 75)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(142, 113, 62)"
         },
         "panel": null,
         "menu": null,
@@ -268,16 +268,16 @@
       "metrics": {
         "brandNavy": "#002140",
         "background": {
-          "background": "rgb(217, 233, 241)",
+          "background": "rgb(0, 33, 64)",
           "backgroundImage": "none",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "hero": {
-          "background": "rgba(0, 0, 0, 0)",
-          "backgroundImage": "linear-gradient(115deg, rgb(57, 116, 147) 0%, rgb(86, 139, 168) 100%)",
-          "color": "rgb(0, 33, 64)",
-          "border": "rgb(0, 33, 64)"
+          "background": "rgb(0, 33, 64)",
+          "backgroundImage": "none",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)"
         },
         "card": null,
         "panel": null,
