@@ -44,7 +44,7 @@
       }
       const box = button.getBoundingClientRect();
       if (!box.width || !box.height) return;
-      const keepTrees = button.matches('.lake-header .lake-menu-toggle,.lake-hero-centered > .lake-cta');
+      const keepTrees = button.matches('.lake-header .lake-menu-toggle');
       let art = button.querySelector(':scope > .bh-button-art');
       if (!art) {
         art = document.createElement('b');
