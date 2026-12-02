@@ -62,9 +62,6 @@
 
 .lakeside-inner .menu-bag-shortcut{position:fixed;z-index:30;right:24px;bottom:24px;display:flex;gap:12px;align-items:center;min-height:48px;padding:12px 20px;border:1px solid var(--bh-gold);background:var(--bh-navy);color:var(--bh-cream);box-shadow:4px 4px 0 var(--bh-gold);font:600 14px 'DM Sans',Arial,sans-serif;cursor:pointer}
 .lakeside-inner.menu-page .content{padding-bottom:110px}
-.lakeside-inner #kids-cocktails{display:block}
-.lakeside-inner #kids-cocktails .menu-category-heading{display:grid;grid-template-columns:1fr 1fr;align-items:center;position:static}
-@media(max-width:700px){.lakeside-inner #kids-cocktails .menu-category-heading{grid-template-columns:1fr}}
 
 .lakeside-inner .editorial-panel-image{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-top:28px}
 .lakeside-inner .editorial-intro{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
