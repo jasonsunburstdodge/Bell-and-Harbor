@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-02T19:46:11.237Z",
-  "sourceCommit": "c8cb9fa3136d333d77e00f8d0541f170723f52d5",
+  "capturedAt": "2026-12-02T20:26:00.111Z",
+  "sourceCommit": "3fc8e7459cecddf83c86e8f6717f5d2033408e9e",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -52,7 +52,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -72,10 +72,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
-        "ctaLeft": 27.234375,
-        "ctaRight": 272.765625,
+        "ctaLeft": 22.71875,
+        "ctaRight": 277.28125,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -113,7 +113,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -133,7 +133,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.44px",
+        "ctaLetterSpacing": "1.3572px",
         "ctaHeight": 56,
         "ctaLeft": 7.796875,
         "ctaRight": 382.203125,
@@ -181,7 +181,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -201,10 +201,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.17px",
+        "ctaLetterSpacing": "1.26px",
         "ctaHeight": 44,
         "ctaLeft": 70,
-        "ctaRight": 187.53125,
+        "ctaRight": 193.34375,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -249,7 +249,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -269,10 +269,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.17px",
+        "ctaLetterSpacing": "1.0179px",
         "ctaHeight": 44,
         "ctaLeft": 46,
-        "ctaRight": 163.53125,
+        "ctaRight": 154.171875,
         "navShadow": "rgba(0, 0, 0, 0.133) 0px 9px 19px 0px",
         "navRadius": "0px",
         "overflow": false,
@@ -329,7 +329,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -349,10 +349,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
         "ctaLeft": 40,
-        "ctaRight": 216.734375,
+        "ctaRight": 227.171875,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -409,7 +409,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -429,7 +429,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.3572px",
         "ctaHeight": 55,
         "ctaLeft": 22,
         "ctaRight": 368,
@@ -489,7 +489,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -509,10 +509,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
         "ctaLeft": 40,
-        "ctaRight": 216.734375,
+        "ctaRight": 227.171875,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -569,7 +569,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -589,7 +589,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.3572px",
         "ctaHeight": 55,
         "ctaLeft": 22,
         "ctaRight": 368,
@@ -649,7 +649,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -669,10 +669,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
         "ctaLeft": 40,
-        "ctaRight": 216.734375,
+        "ctaRight": 227.171875,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -729,7 +729,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -749,7 +749,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.3572px",
         "ctaHeight": 55,
         "ctaLeft": 22,
         "ctaRight": 368,
@@ -809,7 +809,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -829,10 +829,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
         "ctaLeft": 40,
-        "ctaRight": 216.734375,
+        "ctaRight": 227.171875,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -889,7 +889,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -909,7 +909,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.3572px",
         "ctaHeight": 55,
         "ctaLeft": 22,
         "ctaRight": 368,
@@ -957,7 +957,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -977,10 +977,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "2.28px",
+        "ctaLetterSpacing": "2.66px",
         "ctaHeight": 55,
         "ctaLeft": 564,
-        "ctaRight": 755.921875,
+        "ctaRight": 776.25,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -1025,7 +1025,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -1045,7 +1045,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "2.28px",
+        "ctaLetterSpacing": "2.1489px",
         "ctaHeight": 55,
         "ctaLeft": 50,
         "ctaRight": 340,
@@ -1093,7 +1093,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -1161,7 +1161,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -1184,7 +1184,7 @@
         "ctaLetterSpacing": "normal",
         "ctaHeight": 44,
         "ctaLeft": 30,
-        "ctaRight": 108,
+        "ctaRight": 106,
         "navShadow": "rgba(0, 0, 0, 0.133) 0px 9px 19px 0px",
         "navRadius": "0px",
         "overflow": false,
@@ -1229,7 +1229,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -1249,10 +1249,10 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
         "ctaLeft": 40,
-        "ctaRight": 265.53125,
+        "ctaRight": 278.5625,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -1297,7 +1297,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -1317,7 +1317,7 @@
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.56px",
+        "ctaLetterSpacing": "1.3572px",
         "ctaHeight": 55,
         "ctaLeft": 22,
         "ctaRight": 368,
@@ -1369,7 +1369,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
@@ -1391,7 +1391,7 @@
         "ctaBoxShadow": "none",
         "ctaLetterSpacing": "0.5px",
         "ctaHeight": 55,
-        "ctaLeft": 559,
+        "ctaLeft": 532,
         "ctaRight": 684,
         "navShadow": "none",
         "navRadius": "0px",
@@ -1441,7 +1441,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "scoped-cypresses"
+            "version": "gold-section-headings"
           }
         ],
         "brandNavy": "#002140",
