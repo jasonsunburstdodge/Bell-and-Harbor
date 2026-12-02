@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-02T19:33:42.381Z",
-  "sourceCommit": "93ba19fe72fe55b13186e4fe235f058a7587efed",
+  "capturedAt": "2026-12-02T19:46:11.237Z",
+  "sourceCommit": "c8cb9fa3136d333d77e00f8d0541f170723f52d5",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -52,7 +52,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -113,7 +113,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -181,7 +181,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -249,7 +249,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -329,7 +329,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -409,7 +409,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -489,7 +489,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -569,7 +569,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -649,7 +649,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -729,7 +729,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -809,7 +809,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -889,7 +889,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -957,7 +957,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1025,7 +1025,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1093,7 +1093,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1161,7 +1161,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1229,7 +1229,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1297,7 +1297,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "larger-cypresses"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1369,7 +1369,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "menu-motifs"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
@@ -1441,7 +1441,7 @@
           },
           {
             "name": "navy-theme.css",
-            "version": "menu-motifs"
+            "version": "scoped-cypresses"
           }
         ],
         "brandNavy": "#002140",
