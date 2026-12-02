@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T00:00:49.328Z",
+  "capturedAt": "2026-12-02T00:26:59.451Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
   "issues": [],
   "screenshots": {
@@ -57,13 +57,13 @@
         "x": 0,
         "y": 2185,
         "w": 1024,
-        "h": 265
+        "h": 646
       },
       "body": {
         "x": 0,
         "y": 0,
         "w": 1024,
-        "h": 2451
+        "h": 2831
       },
       "imageStatus": [
         {
@@ -92,6 +92,10 @@
         },
         {
           "src": "lakeside-patio-guitarist-and-guests.webp",
+          "loaded": true
+        },
+        {
+          "src": "adriatica-footer-panorama.svg",
           "loaded": true
         }
       ],
@@ -161,13 +165,13 @@
         "x": 0,
         "y": 2601,
         "w": 1440,
-        "h": 265
+        "h": 647
       },
       "body": {
         "x": 0,
         "y": 0,
         "w": 1440,
-        "h": 2866
+        "h": 3248
       },
       "imageStatus": [
         {
@@ -196,6 +200,10 @@
         },
         {
           "src": "lakeside-patio-guitarist-and-guests.webp",
+          "loaded": true
+        },
+        {
+          "src": "adriatica-footer-panorama.svg",
           "loaded": true
         }
       ],
@@ -265,13 +273,13 @@
         "x": 0,
         "y": 2396,
         "w": 390,
-        "h": 408
+        "h": 566
       },
       "body": {
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 2804
+        "h": 2962
       },
       "imageStatus": [
         {
@@ -300,6 +308,10 @@
         },
         {
           "src": "lakeside-patio-guitarist-and-guests.webp",
+          "loaded": true
+        },
+        {
+          "src": "adriatica-footer-panorama.svg",
           "loaded": true
         }
       ],
@@ -432,9 +444,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      119.87,
-      94.43,
-      88.46
+      119.95,
+      94.49,
+      88.56
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
