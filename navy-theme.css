@@ -436,3 +436,16 @@ body.lakeside-inner .page-hero .eyebrow::after {
   content: none;
   display: none;
 }
+
+/* Use the full action width now that the decorative tracks are gone. */
+body.lakeside-redesign .lake-quick-actions a {
+  grid-template-columns: minmax(0,1fr);
+}
+@media (max-width: 570px) {
+  body.lakeside-inner .order-menu-title {
+    flex-wrap: wrap;
+  }
+  body.lakeside-inner .order-menu-title h2 {
+    flex: 1 0 100%;
+  }
+}
