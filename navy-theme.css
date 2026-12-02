@@ -391,3 +391,15 @@ body.lakeside-redesign .lake-feature h2::after {flex-basis: 6px;}
   body.lakeside-redesign main .lake-menu-events .lake-feature h2::before,
   body.lakeside-redesign main .lake-menu-events .lake-feature h2::after {flex-basis: 4px;}
 }
+
+/* Keep the gold border, without decorative rules or arrow marks inside buttons. */
+body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not(.lake-video-location a)::before,
+body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not(.lake-video-location a)::after,
+body:is(.lakeside-redesign,.lakeside-inner) .lake-navigation .lake-order::before,
+body:is(.lakeside-redesign,.lakeside-inner) .lake-navigation .lake-order::after {
+  content: none !important;
+  display: none !important;
+}
+body:is(.lakeside-redesign,.lakeside-inner) main :is(a[href],button,summary):not(.lake-video-location a) {
+  text-decoration: none;
+}
