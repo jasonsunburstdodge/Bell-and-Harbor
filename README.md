@@ -20,6 +20,7 @@ https://jasonsunburstdodge.github.io/Bell-and-Harbor/
 - Main menu: `/menus/main/`
 - Craft cocktails: `/menus/drinks/`
 - Kids menu: `/menus/kids/`
+- Dessert menu: `/menus/desserts/`
 - Private events: `/private-events/`
 - Events calendar: `/events/`
 - Contact and directions: `/contact/`
