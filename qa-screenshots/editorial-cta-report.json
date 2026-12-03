@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-03T18:34:56.912Z",
-  "sourceCommit": "e28807420ddd0c9cc6d01db001367ea28592d727",
+  "capturedAt": "2026-12-03T19:04:09.913Z",
+  "sourceCommit": "28e3b00eb09f0a55d49235d41477a9cc07ea4cc2",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -86,6 +86,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -155,6 +159,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -231,6 +239,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -308,6 +324,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -392,6 +416,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -473,6 +505,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -553,6 +593,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -634,6 +678,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -714,6 +762,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -795,6 +851,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -875,6 +939,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -956,6 +1028,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1028,6 +1108,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1105,6 +1189,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1181,6 +1269,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1258,6 +1350,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1334,6 +1430,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1411,6 +1511,10 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1495,6 +1599,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
@@ -1580,6 +1692,14 @@
           {
             "name": "desktop-refinements.css",
             "version": "1"
+          },
+          {
+            "name": "menu-image-updates.css",
+            "version": "20261203"
+          },
+          {
+            "name": "order-call.css",
+            "version": "20261203"
           }
         ],
         "brandNavy": "#002140",
