@@ -60,3 +60,13 @@ The food source did not include prices, so food prices are omitted. Internal doc
 Every dark text color on a light surface uses the approved logo navy, `#002140`. Light text on blue backgrounds remains readable. Shared menu typography lives in `lakeside-menus.css`; the existing hero, header dimensions, logos and photography are preserved. Stylesheet URLs on all 11 pages use the `20261118-menus-navy-text` cache version.
 
 The source before this update is preserved at commit `ccfdbd21393c0394aed63d572e5b55e743a817c5` in branch `backup-before-email-menus-20261118`. The existing editorial CTA workflow checks all 11 routes on desktop and mobile, including menu content counts, navy text, header geometry, images and horizontal overflow.
+
+## Custom domain preparation (Dec. 3, 2026)
+
+Task: `domain-paths-20261203`.
+
+All 10 HTML pages use directory-relative runtime URLs, so the same files work at the existing `/Bell-and-Harbor/` preview and at the root of `https://bellandharbor.com/`. This updates 420 asset and navigation paths while preserving query strings, menu anchors, page content and styling. The 10 canonical URLs and three homepage structured-data URLs use the final domain.
+
+Validation: all 860 local URL resolutions passed across both deployment paths, including image, video, poster, stylesheet, script and navigation references; six CSS resource references also resolve to existing source files. Independent diff review confirmed only the intended URL changes in the HTML.
+
+The previous source is preserved at commit `847c30a2e69ec6542fb160431dc57321d477bc4e` and branch `backup-before-domain-paths-20261203`. This change prepares the site files; custom-domain, DNS and HTTPS settings are a separate step.
