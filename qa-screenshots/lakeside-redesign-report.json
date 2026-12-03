@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-03T04:53:59.642Z",
+  "capturedAt": "2026-12-03T04:56:33.230Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
   "issues": [],
   "screenshots": {
@@ -261,17 +261,17 @@
         "x": 0,
         "y": 1048,
         "w": 390,
-        "h": 596
+        "h": 581
       },
       "events": {
         "x": 0,
-        "y": 1644,
+        "y": 1629,
         "w": 390,
         "h": 452
       },
       "footer": {
         "x": 0,
-        "y": 2096,
+        "y": 2082,
         "w": 390,
         "h": 608
       },
@@ -279,7 +279,7 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 2705
+        "h": 2690
       },
       "imageStatus": [
         {
@@ -458,9 +458,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      118.64,
-      96.41,
-      91.49
+      119.5,
+      96.57,
+      91.35
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
