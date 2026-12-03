@@ -1,0 +1,40 @@
+/* Show the complete supplied artwork and logo at every screen width. */
+body.lakeside-inner .page-hero.page-hero--menu-brand > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: 384 / 283;
+  object-fit: contain;
+  object-position: center;
+  align-self: center;
+  margin: 0;
+}
+
+/* Food sections use the full content width after their photos are removed. */
+body.lakeside-inner .menu-group.menu-group--text,
+body.lakeside-inner.menu-page .menu-group.menu-group--text,
+body.lakeside-inner .order-preview .menu-group.menu-group--text {
+  display: block;
+}
+
+body.lakeside-inner .menu-group--text .menu-category-heading,
+body.lakeside-inner .order-preview .menu-group--text .menu-category-heading {
+  display: block;
+  position: static;
+  margin: 0 0 24px;
+}
+
+body.lakeside-inner .menu-group--text .menu-category-heading h2 {
+  max-width: none;
+  margin: 0;
+}
+
+body.lakeside-inner .menu-group.menu-group--text > .menu-section-note {
+  margin-bottom: 24px;
+}
+
+body.lakeside-inner .menu-overview-cards {
+  align-items: start;
+}

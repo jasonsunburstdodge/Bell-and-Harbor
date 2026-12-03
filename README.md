@@ -70,3 +70,15 @@ All 10 HTML pages use directory-relative runtime URLs, so the same files work at
 Validation: all 860 local URL resolutions passed across both deployment paths, including image, video, poster, stylesheet, script and navigation references; six CSS resource references also resolve to existing source files. Independent diff review confirmed only the intended URL changes in the HTML.
 
 The previous source is preserved at commit `847c30a2e69ec6542fb160431dc57321d477bc4e` and branch `backup-before-domain-paths-20261203`. This change prepares the site files; custom-domain, DNS and HTTPS settings are a separate step.
+
+## Menu image update (Dec. 3, 2026)
+
+Task: `menu-image-cleanup-20261203`.
+
+The menus overview, main menu, kids menu, dessert menu and ordering page use the supplied Bell and Harbor artwork as their hero image. The full artwork remains visible across screen sizes. Its descriptive asset name is `assets/redesign/bell-and-harbor-adriatica-village-menu-hero.webp`; the original image bytes and color profile are preserved.
+
+Twenty-five food photos were removed from menu cards and category headings. Food sections now use the available content width. Homepage imagery and cocktail photography remain in place, including the craft cocktails hero, the overview card and the three ordering-page cocktail sections.
+
+Validation covered 820 local URL resolutions across the project preview and domain-root layouts, preserved page copy and anchor IDs, and unchanged homepage and craft cocktails HTML. Existing image filenames, embedded metadata and visible image text were audited. The new asset uses its actual WebP file extension and descriptive alternative text.
+
+Source before this update is preserved at commit `2500c665b4c6b698944eb48605304b4c3d2dfb9c` and branch `backup-before-menu-image-cleanup-20261203`.
