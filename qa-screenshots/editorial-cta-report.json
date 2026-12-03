@@ -1,28 +1,53 @@
 {
-  "capturedAt": "2026-12-03T04:46:31.954Z",
-  "sourceCommit": "04f3d9d6419586329d14397582b5334804e0b6d1",
+  "capturedAt": "2026-12-03T04:56:50.341Z",
+  "sourceCommit": "3744e491b6b7d936d71b53bdde82238340c3dd6f",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
     "home-desktop: Header height changed from approved 133px/100px",
     "home-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
     "menus-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "menus-desktop: Header height changed from approved 133px/100px",
     "menus-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
     "main-menu-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "main-menu-desktop: Primary control missing: .button",
+    "main-menu-desktop: Primary control retained default rounding",
+    "main-menu-desktop: Header height changed from approved 133px/100px",
     "main-menu-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "main-menu-mobile: Primary control missing: .button",
+    "main-menu-mobile: Primary control retained default rounding",
     "cocktails-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "cocktails-desktop: Primary control missing: .button",
+    "cocktails-desktop: Primary control retained default rounding",
+    "cocktails-desktop: Header height changed from approved 133px/100px",
     "cocktails-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "cocktails-mobile: Primary control missing: .button",
+    "cocktails-mobile: Primary control retained default rounding",
     "kids-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "kids-desktop: Primary control missing: .button",
+    "kids-desktop: Primary control retained default rounding",
+    "kids-desktop: Header height changed from approved 133px/100px",
     "kids-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "kids-mobile: Primary control missing: .button",
+    "kids-mobile: Primary control retained default rounding",
     "desserts-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "desserts-desktop: Primary control missing: .button",
+    "desserts-desktop: Primary control retained default rounding",
+    "desserts-desktop: Header height changed from approved 133px/100px",
     "desserts-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "desserts-mobile: Primary control missing: .button",
+    "desserts-mobile: Primary control retained default rounding",
     "private-events-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "private-events-desktop: Header height changed from approved 133px/100px",
     "private-events-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
     "events-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "events-desktop: Header height changed from approved 133px/100px",
     "events-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
     "contact-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "contact-desktop: Header height changed from approved 133px/100px",
     "contact-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed",
     "order-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
+    "order-desktop: Header height changed from approved 133px/100px",
     "order-mobile: Current menu/navy styles or approved header/CTA geometry not confirmed"
   ],
   "views": [
@@ -49,6 +74,10 @@
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -110,6 +139,10 @@
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -180,6 +213,10 @@
             "version": "gold-panorama"
           },
           {
+            "name": "shared-navigation.css",
+            "version": "1"
+          },
+          {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
           }
@@ -192,12 +229,12 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
+        "orderBeforeContent": "\"\"",
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
@@ -212,7 +249,8 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -246,6 +284,10 @@
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -312,20 +354,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -340,19 +382,13 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.68px",
-        "ctaHeight": 55,
-        "ctaLeft": 40,
-        "ctaRight": 227.171875,
+        "orderBeforeContent": "\"\"",
+        "ctaFound": false,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -360,7 +396,10 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -392,20 +431,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -426,13 +465,7 @@
         "orderHeight": 0,
         "orderFontSize": "16px",
         "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.3572px",
-        "ctaHeight": 55,
-        "ctaLeft": 22,
-        "ctaRight": 368,
+        "ctaFound": false,
         "navShadow": "rgba(0, 0, 0, 0.133) 0px 9px 19px 0px",
         "navRadius": "0px",
         "overflow": false,
@@ -440,7 +473,9 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding"
       ]
     },
     {
@@ -472,20 +507,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -500,19 +535,13 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.68px",
-        "ctaHeight": 55,
-        "ctaLeft": 40,
-        "ctaRight": 227.171875,
+        "orderBeforeContent": "\"\"",
+        "ctaFound": false,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -520,7 +549,10 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -552,20 +584,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -586,13 +618,7 @@
         "orderHeight": 0,
         "orderFontSize": "16px",
         "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.3572px",
-        "ctaHeight": 55,
-        "ctaLeft": 22,
-        "ctaRight": 368,
+        "ctaFound": false,
         "navShadow": "rgba(0, 0, 0, 0.133) 0px 9px 19px 0px",
         "navRadius": "0px",
         "overflow": false,
@@ -600,7 +626,9 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding"
       ]
     },
     {
@@ -632,20 +660,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -660,19 +688,13 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.68px",
-        "ctaHeight": 55,
-        "ctaLeft": 40,
-        "ctaRight": 227.171875,
+        "orderBeforeContent": "\"\"",
+        "ctaFound": false,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -680,7 +702,10 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -712,20 +737,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -746,13 +771,7 @@
         "orderHeight": 0,
         "orderFontSize": "16px",
         "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.3572px",
-        "ctaHeight": 55,
-        "ctaLeft": 22,
-        "ctaRight": 368,
+        "ctaFound": false,
         "navShadow": "rgba(0, 0, 0, 0.133) 0px 9px 19px 0px",
         "navRadius": "0px",
         "overflow": false,
@@ -760,7 +779,9 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding"
       ]
     },
     {
@@ -792,20 +813,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -820,19 +841,13 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.68px",
-        "ctaHeight": 55,
-        "ctaLeft": 40,
-        "ctaRight": 227.171875,
+        "orderBeforeContent": "\"\"",
+        "ctaFound": false,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -840,7 +855,10 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -872,20 +890,20 @@
             "version": "20261119-cool-white-blue"
           },
           {
-            "name": "ordering-preview.css",
-            "version": "20261119-cool-white-blue"
-          },
-          {
             "name": "lakeside-editorial.css",
             "version": "20261119-cool-white-blue"
           },
           {
             "name": "menu-navigation.css",
-            "version": "below-menu"
+            "version": "order-together"
           },
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -906,13 +924,7 @@
         "orderHeight": 0,
         "orderFontSize": "16px",
         "orderBeforeContent": "none",
-        "ctaFound": true,
-        "ctaBorderRadius": "0px",
-        "ctaBoxShadow": "none",
-        "ctaLetterSpacing": "1.3572px",
-        "ctaHeight": 55,
-        "ctaLeft": 22,
-        "ctaRight": 368,
+        "ctaFound": false,
         "navShadow": "rgba(0, 0, 0, 0.133) 0px 9px 19px 0px",
         "navRadius": "0px",
         "overflow": false,
@@ -920,7 +932,9 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Primary control missing: .button",
+        "Primary control retained default rounding"
       ]
     },
     {
@@ -956,6 +970,10 @@
             "version": "gold-panorama"
           },
           {
+            "name": "shared-navigation.css",
+            "version": "1"
+          },
+          {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
           }
@@ -968,12 +986,12 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
+        "orderBeforeContent": "\"\"",
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
@@ -988,7 +1006,8 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -1022,6 +1041,10 @@
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -1092,6 +1115,10 @@
             "version": "gold-panorama"
           },
           {
+            "name": "shared-navigation.css",
+            "version": "1"
+          },
+          {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
           }
@@ -1104,12 +1131,12 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
+        "orderBeforeContent": "\"\"",
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
@@ -1124,7 +1151,8 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -1158,6 +1186,10 @@
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -1228,6 +1260,10 @@
             "version": "gold-panorama"
           },
           {
+            "name": "shared-navigation.css",
+            "version": "1"
+          },
+          {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
           }
@@ -1240,12 +1276,12 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
+        "orderBeforeContent": "\"\"",
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
@@ -1260,7 +1296,8 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -1294,6 +1331,10 @@
           {
             "name": "footer-sitemap.css",
             "version": "gold-panorama"
+          },
+          {
+            "name": "shared-navigation.css",
+            "version": "1"
           },
           {
             "name": "navy-theme.css",
@@ -1357,7 +1398,7 @@
           },
           {
             "name": "preview.css",
-            "version": "20261119-cool-white-blue"
+            "version": "complete-menu"
           },
           {
             "name": "lakeside-editorial.css",
@@ -1368,8 +1409,16 @@
             "version": "gold-panorama"
           },
           {
+            "name": "shared-navigation.css",
+            "version": "1"
+          },
+          {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "ordering-preview.css",
+            "version": "20261119-cool-white-blue"
           }
         ],
         "brandNavy": "#002140",
@@ -1380,12 +1429,12 @@
           "Contact"
         ],
         "hasStyle": false,
-        "headerHeight": 133,
-        "logoWidth": 180,
-        "logoHeight": 200,
-        "orderHeight": 18.1875,
+        "headerHeight": 49.875,
+        "logoWidth": 112.5,
+        "logoHeight": 125,
+        "orderHeight": 26.1875,
         "orderFontSize": "16px",
-        "orderBeforeContent": "none",
+        "orderBeforeContent": "\"\"",
         "ctaFound": true,
         "ctaBorderRadius": "0px",
         "ctaBoxShadow": "none",
@@ -1400,7 +1449,8 @@
         "h1": 1
       },
       "issues": [
-        "Current menu/navy styles or approved header/CTA geometry not confirmed"
+        "Current menu/navy styles or approved header/CTA geometry not confirmed",
+        "Header height changed from approved 133px/100px"
       ]
     },
     {
@@ -1429,7 +1479,7 @@
           },
           {
             "name": "preview.css",
-            "version": "20261119-cool-white-blue"
+            "version": "complete-menu"
           },
           {
             "name": "lakeside-editorial.css",
@@ -1440,8 +1490,16 @@
             "version": "gold-panorama"
           },
           {
+            "name": "shared-navigation.css",
+            "version": "1"
+          },
+          {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "ordering-preview.css",
+            "version": "20261119-cool-white-blue"
           }
         ],
         "brandNavy": "#002140",
