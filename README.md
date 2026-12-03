@@ -82,3 +82,17 @@ Twenty-five food photos were removed from menu cards and category headings. Food
 Validation covered 820 local URL resolutions across the project preview and domain-root layouts, preserved page copy and anchor IDs, and unchanged homepage and craft cocktails HTML. Existing image filenames, embedded metadata and visible image text were audited. The new asset uses its actual WebP file extension and descriptive alternative text.
 
 Source before this update is preserved at commit `2500c665b4c6b698944eb48605304b4c3d2dfb9c` and branch `backup-before-menu-image-cleanup-20261203`.
+
+## Temporary telephone ordering (Dec. 3, 2026)
+
+Task: `phone-ordering-20261203`.
+
+All 15 links that previously opened the online ordering page now open a navy-and-gold dialog with the message “Call to place an order for delivery or pickup.” Its telephone button reads “Call 972-369-7086” and uses `tel:+19723697086`. The links themselves retain that telephone URL as a fallback. Online-order navigation is disabled while this temporary flow is active.
+
+The existing ordering route automatically opens the same dialog for direct visitors. Its 59 item buttons and floating shortcut also open the dialog; the sample cart controls and cart script are no longer active. The page title, hero and menu overview wording now describe telephone ordering.
+
+The shared `order-call.js` and `order-call.css` load on all 10 pages. The native modal has an accessible title, a close button, Escape and backdrop dismissal, keyboard focus restoration and scroll-position preservation. Its styles are scoped to the popup. All existing image and video elements are preserved.
+
+Validation: JavaScript syntax check, independent source review, all 75 popup triggers, telephone fallbacks, preserved media, skip links and 828 local URL resolutions across both deployment paths passed.
+
+Source before this update is preserved at commit `e12fc23dc2edd79797cb4f689f55c33098ff682e` and branch `backup-before-phone-ordering-20261203`.
