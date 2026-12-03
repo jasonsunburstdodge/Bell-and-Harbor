@@ -1,0 +1,43 @@
+/* Desktop layout refinement. Mobile and tablet rules remain in their original stylesheets. */
+@media (min-width:851px) {
+  body.lakeside-inner .page-hero:not(.no-image) {
+    --bh-desktop-hero-height: clamp(340px, 29vw, 440px);
+    min-height: var(--bh-desktop-hero-height);
+    grid-template-rows: minmax(var(--bh-desktop-hero-height), auto);
+  }
+  body.lakeside-inner .page-hero:not(.no-image) > div:first-child {
+    padding-block: 94px 34px;
+  }
+  body.lakeside-inner .page-hero > img {
+    height: var(--bh-desktop-hero-height, auto);
+    min-height: 0;
+    align-self: center;
+  }
+  body.lakeside-inner .menu-overview-cards {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    width: min(100%, 1050px);
+    margin-inline: auto;
+    gap: 32px;
+  }
+  body.lakeside-inner .menu-overview-cards .card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+  body.lakeside-inner .content > .section:has(+ .split) > p {
+    margin-inline: auto;
+    text-align: center;
+  }
+  body.lakeside-inner .content > .section:has(+ .split) > .buttons {justify-content:center}
+  body.lakeside-inner #cal-grid {background: var(--bh-theme-raised)}
+  body.lakeside-inner #cal-grid span {box-shadow: 0 0 0 1px var(--bh-theme-line)}
+  body.lakeside-inner #cal-grid span:empty {background: var(--bh-theme-raised)}
+}
+@media (min-width:1024px) {
+  body.lakeside-redesign .lake-video-hero h1.lake-video-heading {
+    max-width: 36ch;
+    text-wrap: balance;
+  }
+}
+
