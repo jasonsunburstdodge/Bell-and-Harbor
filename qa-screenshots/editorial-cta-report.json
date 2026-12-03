@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-03T04:38:56.864Z",
-  "sourceCommit": "a0c9245144f37076fe599c641993e18fc306f9b4",
+  "capturedAt": "2026-12-03T04:46:31.954Z",
+  "sourceCommit": "04f3d9d6419586329d14397582b5334804e0b6d1",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -321,7 +321,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -401,7 +401,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -481,7 +481,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -561,7 +561,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -641,7 +641,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -721,7 +721,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -801,7 +801,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
@@ -881,7 +881,7 @@
           },
           {
             "name": "menu-navigation.css",
-            "version": "20261119-cool-white-blue"
+            "version": "below-menu"
           },
           {
             "name": "footer-sitemap.css",
