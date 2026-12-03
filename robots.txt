@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /qa-screenshots/
+Disallow: /tools/
+
+Sitemap: https://bellandharbor.com/sitemap.xml

@@ -96,3 +96,9 @@ The shared `order-call.js` and `order-call.css` load on all 10 pages. The native
 Validation: JavaScript syntax check, independent source review, all 75 popup triggers, telephone fallbacks, preserved media, skip links and 828 local URL resolutions across both deployment paths passed.
 
 Source before this update is preserved at commit `e12fc23dc2edd79797cb4f689f55c33098ff682e` and branch `backup-before-phone-ordering-20261203`.
+
+## Custom domain go-live and search setup (Dec. 3, 2026)
+
+Task: `domain-golive-seo-20261203`.
+
+Adds `CNAME` (`bellandharbor.com`), `robots.txt`, `sitemap.xml` (10 pages, absolute `https://bellandharbor.com/` URLs), unique title tags and meta descriptions, Open Graph and Twitter card tags with 1200 by 630 share images in `assets/og/`, and descriptive alt text for every content image. Decorative images keep empty alt text. Page URLs are unchanged: lowercase, hyphenated, folder style with a trailing slash.
