@@ -33,7 +33,7 @@ GitHub Pages should be configured to deploy from the **main** branch, **/(root)*
 
 ## Not live / production blockers
 - Food prices and dietary labels still need confirmed content.
-- Restaurant street address, phone, hours and parking details are pending confirmation.
+- Phone 972.369.7086 and hours (Open Daily 11am to 11pm) confirmed Dec. 2. Soft opening Friday, Dec. 11. Sign date is TBD; the sign is not shown on the site. Street address and parking remain as already listed.
 - Private-events and contact forms require a backend to submit real inquiries.
 - Online ordering and delivery handoff are not connected.
 - Events calendar has list and calendar modes, but no confirmed event feed or event dates.
