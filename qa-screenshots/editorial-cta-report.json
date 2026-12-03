@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-03T05:03:27.688Z",
-  "sourceCommit": "b07033375a0a128515c7eed061dd0f058ce5c5c5",
+  "capturedAt": "2026-12-03T05:10:50.160Z",
+  "sourceCommit": "57abbfb794df5448d4648b3fff5ff96cdccba5f0",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -82,6 +82,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -147,6 +151,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -219,6 +227,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -292,6 +304,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -372,6 +388,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -449,6 +469,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -525,6 +549,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -602,6 +630,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -678,6 +710,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -755,6 +791,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -831,6 +871,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -908,6 +952,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -976,6 +1024,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1049,6 +1101,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1121,6 +1177,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1194,6 +1254,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1266,6 +1330,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1287,8 +1355,8 @@
         "ctaBoxShadow": "none",
         "ctaLetterSpacing": "1.68px",
         "ctaHeight": 55,
-        "ctaLeft": 40,
-        "ctaRight": 278.5625,
+        "ctaLeft": 176.1875,
+        "ctaRight": 414.75,
         "navShadow": "none",
         "navRadius": "0px",
         "overflow": false,
@@ -1339,6 +1407,10 @@
           {
             "name": "navy-theme.css",
             "version": "gold-section-headings"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1419,6 +1491,10 @@
           {
             "name": "ordering-preview.css",
             "version": "20261119-cool-white-blue"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
@@ -1500,6 +1576,10 @@
           {
             "name": "ordering-preview.css",
             "version": "20261119-cool-white-blue"
+          },
+          {
+            "name": "desktop-refinements.css",
+            "version": "1"
           }
         ],
         "brandNavy": "#002140",
