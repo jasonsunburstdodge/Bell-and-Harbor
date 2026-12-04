@@ -5,7 +5,7 @@ if(t&&n){t.addEventListener('click',()=>{const open=n.classList.toggle('open');t
 const y=q('#year');if(y)y.textContent=String(new Date().getFullYear());
 const track=(action)=>{if(Array.isArray(window.dataLayer))window.dataLayer.push({event:'bell_harbor_action',action});};
 qa('[data-track]').forEach(a=>a.addEventListener('click',()=>track(a.dataset.track)));
-qa('form[data-preview]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;const s=f.querySelector('[role=status]');if(s){s.textContent='Details reviewed.';s.className='status'}track(f.dataset.preview)}));
+qa('form[data-preview]').forEach(f=>{f.addEventListener('submit',e=>{e.preventDefault()});f.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>track(f.dataset.preview+'_call')))});
 const date=q('#r-date');if(date){const d=new Date();date.min=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 qa('[data-view]').forEach(b=>b.addEventListener('click',()=>{qa('[data-view]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});q('#event-list').hidden=b.dataset.view!=='list';q('#event-calendar').hidden=b.dataset.view!=='calendar'}));
 qa('[data-filter]').forEach(b=>b.addEventListener('click',()=>{qa('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))})}));

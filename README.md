@@ -87,7 +87,7 @@ Source before this update is preserved at commit `2500c665b4c6b698944eb48605304b
 
 Task: `phone-ordering-20261203`.
 
-All 15 links that previously opened the online ordering page now open a navy-and-gold dialog with the message “Call to place an order for delivery or pickup.” Its telephone button reads “Call 972-369-7086” and uses `tel:+19723697086`. The links themselves retain that telephone URL as a fallback. Online-order navigation is disabled while this temporary flow is active.
+All 15 links that previously opened the online ordering page now open a navy-and-gold dialog with the message “Call to place an order for delivery or pickup.” Its telephone button reads “Call 972.369.7086” and uses `tel:+19723697086`. The links themselves retain that telephone URL as a fallback. Online-order navigation is disabled while this temporary flow is active.
 
 The existing ordering route automatically opens the same dialog for direct visitors. Its 59 item buttons and floating shortcut also open the dialog; the sample cart controls and cart script are no longer active. The page title, hero and menu overview wording now describe telephone ordering.
 

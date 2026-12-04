@@ -96,11 +96,17 @@
 
       callLink.className = 'order-call-action';
       callLink.href = phoneHref;
-      callLink.textContent = 'Call 972-369-7086';
+      callLink.textContent = 'Call 972.369.7086';
       callLink.setAttribute('autofocus', '');
 
       dialog.append(closeButton, title, callLink);
       document.body.append(dialog);
+      dialog.addEventListener('keydown', event => {
+        if (event.key !== 'Tab') return;
+        event.preventDefault();
+        const toClose = event.shiftKey ? document.activeElement !== closeButton : document.activeElement === callLink;
+        (toClose ? closeButton : callLink).focus({preventScroll: true});
+      });
 
       dialog.addEventListener('pointerdown', event => {
         backdropPressed = event.target === dialog && isOutside(event);
