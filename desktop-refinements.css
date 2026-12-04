@@ -31,7 +31,8 @@
   }
   body.lakeside-inner .content > .section:has(+ .split) > .buttons {justify-content:center}
   body.lakeside-inner #cal-grid {background: var(--bh-theme-raised)}
-  body.lakeside-inner #cal-grid span {box-shadow: 0 0 0 1px var(--bh-theme-line)}
+  body.lakeside-inner #cal-grid span,
+  body.lakeside-inner #cal-grid button {box-shadow: 0 0 0 1px var(--bh-theme-line)}
   body.lakeside-inner #cal-grid span:empty {background: var(--bh-theme-raised)}
 }
 @media (min-width:1024px) {

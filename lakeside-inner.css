@@ -321,7 +321,7 @@ body.lakeside-inner{
   color:#f2f8fc;
   background:var(--lake-deep);
 }
-.lakeside-inner .calendar span{border-color:#b2cfde}
+.lakeside-inner .calendar span,.lakeside-inner .calendar button{border-color:#b2cfde}
 /* Keep the original navy footer and cream header from the approved concept. */
 .lakeside-inner .lake-footer{background:var(--lake-deep)}
 @media(max-width:850px){
@@ -419,7 +419,7 @@ body.lakeside-inner{
 
 /* Keep all seven calendar columns inside narrow phone panels. */
 .lakeside-inner #cal-grid{grid-template-columns:repeat(7,minmax(0,1fr));min-width:0}
-@media(max-width:570px){.lakeside-inner #cal-grid{gap:3px}.lakeside-inner #cal-grid span{min-width:0;padding:10px 2px;font-size:11px}}
+@media(max-width:570px){.lakeside-inner #cal-grid{gap:3px}.lakeside-inner #cal-grid span,.lakeside-inner #cal-grid button{min-width:0;padding:10px 2px;font-size:11px}}
 
 /* Navy background runs side to side behind all interior hero lettering. */
 .lakeside-inner .page-hero>div:first-child{padding-left:0;padding-right:0}

@@ -1,5 +1,5 @@
 (() => {
-  const selector = 'main :is(a[href],button,summary):not(.lake-video-location a),.lake-header button,.lake-navigation .lake-order';
+  const selector = 'main :is(a[href],button,summary):not(.lake-video-location a):not(#cal-grid button),.lake-header button,.lake-navigation .lake-order';
   const observed = new WeakSet();
   let frame = 0;
   const observer = 'ResizeObserver' in window ? new ResizeObserver(schedule) : null;
