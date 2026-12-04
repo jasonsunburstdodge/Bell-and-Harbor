@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T13:28:48.918Z",
+  "capturedAt": "2026-12-04T13:49:27.137Z",
   "url": "https://jasonsunburstdodge.github.io/Bell-and-Harbor/",
   "issues": [],
   "screenshots": {
@@ -458,9 +458,9 @@
   ],
   "referenceComparison": {
     "meanAbsoluteRGBDifference": [
-      119.49,
-      96.57,
-      91.4
+      119.51,
+      96.56,
+      91.36
     ],
     "reference": "assets/redesign/reference-concept.jpg",
     "comparison": "qa-screenshots/lakeside-compare-desktop.jpg"
