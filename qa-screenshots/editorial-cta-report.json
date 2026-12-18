@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-08T18:51:11.211Z",
-  "sourceCommit": "0a7ac60dfd9ca266e8fa869ac50f27b127414a33",
+  "capturedAt": "2026-12-18T03:39:59.221Z",
+  "sourceCommit": "7225ab6726e39eee39f93cd7c1c870c2d2d9e920",
   "expectedStyleVersion": "20261119-cool-white-blue",
   "issues": [
     "home-desktop: Current menu/navy styles or approved header/CTA geometry not confirmed",
@@ -77,7 +77,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -150,7 +150,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -230,7 +230,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -315,7 +315,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -407,7 +407,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -496,7 +496,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -584,7 +584,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -669,7 +669,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -753,7 +753,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -842,7 +842,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -930,7 +930,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1019,7 +1019,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1099,7 +1099,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1180,7 +1180,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1260,7 +1260,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1341,7 +1341,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1421,7 +1421,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1502,7 +1502,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1586,7 +1586,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
@@ -1679,7 +1679,7 @@
           },
           {
             "name": "shared-navigation.css",
-            "version": "1"
+            "version": "2"
           },
           {
             "name": "navy-theme.css",
