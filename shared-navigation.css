@@ -29,18 +29,15 @@
 
 .home-village-header .lake-navigation a[aria-current]{text-decoration:underline;text-decoration-color:var(--bh-gold);text-underline-offset:5px}
 
-/* NOW OPEN! pill badge (approved red version, t1684u) */
-.bh-now-open{position:absolute;z-index:10;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;white-space:nowrap;border-radius:999px;background:#C41E2A;color:#fff;font-family:"DM Sans",sans-serif;font-weight:600;line-height:1;text-transform:uppercase;pointer-events:none}
-.bh-now-open-dot{flex:none;border-radius:50%;background:#fff}
+/* NOW OPEN! pill badge (approved red version, bold, no dot, t1686u) */
+.bh-now-open{position:absolute;z-index:10;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;white-space:nowrap;border-radius:999px;background:#C41E2A;color:#fff;font-family:"DM Sans",sans-serif;font-weight:700;line-height:1;text-transform:uppercase;pointer-events:none}
 /* Desktop and tablet: right side of the 50px navy bar */
 @media (min-width:851px){
-  .bh-now-open{right:32px;top:50%;transform:translateY(-50%);height:30px;padding:0 18px 0 14px;gap:8px;font-size:12px;letter-spacing:2px}
-  .bh-now-open-dot{width:6px;height:6px;box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+  .bh-now-open{right:32px;top:50%;transform:translateY(-50%);height:30px;padding:0 16px;font-size:12px;letter-spacing:2px}
 }
 /* Mobile and small tablet (571 to 850): center = (125 + 100% - 72) / 2 */
 @media (max-width:850px){
-  .bh-now-open{left:calc(50% + 26.5px);right:auto;transform:translateX(-50%);top:70px;height:22px;padding:0 9px 0 11px;gap:6px;font-size:10px;letter-spacing:1.6px}
-  .bh-now-open-dot{width:5px;height:5px;box-shadow:none}
+  .bh-now-open{left:calc(50% + 26.5px);right:auto;transform:translateX(-50%);top:70px;height:22px;padding:0 11px;font-size:10px;letter-spacing:1.6px}
 }
 /* Phones up to 570: center = (105 + 100% - 72) / 2 */
 @media (max-width:570px){
